@@ -1,0 +1,25 @@
+{
+    "data_setting": 
+        {
+            "metadata": "metadata.csv",
+            "base_dir": "/home/vboxuser/Desktop/face_dataset",
+            "train_ratio": 0.7,
+            "val_ratio":0.1,
+            "test_ratio":0.2  
+        },
+    
+    "training_setting":
+        {
+            "epoch": 10,
+            "batch_size": 64,
+            "learning_rate": 0.001,
+            "unfreeze_layers": [14,15],
+            "momentum": 0.9,
+            "weight_decay": 0.0001,
+            "pretrained_model": "pretrained/mobilenetv3-large-1cd25616.pth"
+        },
+    "save_setting":
+        {
+            "save_dir": "/home/vboxuser/Desktop/Real_fake_face_classification"
+        }
+}
